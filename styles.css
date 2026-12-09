@@ -1,0 +1,17 @@
+/* Portfolio styles - generated with GitHub Copilot */
+:root { --bg: #0f172a; --fg: #e2e8f0; --accent: #38bdf8; --card: #1e293b; }
+body.light { --bg: #f8fafc; --fg: #0f172a; --accent: #0284c7; --card: #ffffff; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.6; }
+header, nav, main, footer { max-width: 800px; margin: 0 auto; padding: 1rem; }
+header { text-align: center; padding-top: 2rem; }
+h1 { margin: 0; font-size: 2.5rem; }
+.tagline { color: var(--accent); }
+button { background: var(--accent); color: #fff; border: none; border-radius: 8px; padding: 0.5rem 1rem; cursor: pointer; }
+button:hover { opacity: 0.85; }
+nav { display: flex; gap: 1rem; justify-content: center; }
+nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
+section { background: var(--card); border-radius: 12px; padding: 1.5rem; margin: 1rem 0; }
+.filters { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+#project-list li { margin-bottom: 0.75rem; }
+footer { text-align: center; font-size: 0.9rem; opacity: 0.8; }
