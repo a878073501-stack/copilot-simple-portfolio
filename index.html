@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- Built with GitHub Copilot (MLH Global Hack Week Open Source Week) -->
+<!-- Copilot prompt: Create a simple one-page portfolio website with About, Projects and Contact sections, a dark theme, and a theme toggle. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jingtao Li - Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Jingtao Li</h1>
+    <p class="tagline">Student developer &amp; open-source hacker</p>
+    <button id="theme-toggle" type="button">Toggle theme</button>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>Hi! I'm Jingtao Li (GitHub: a878073501-stack). I enjoy building small, useful apps, learning open source, and taking part in hack weeks like MLH Global Hack Week: Open Source Week.</p>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="filters">
+        <button data-filter="all">All</button>
+        <button data-filter="copilot">Copilot</button>
+        <button data-filter="python">Python</button>
+      </div>
+      <ul id="project-list">
+        <li data-category="copilot python">Getting Started with GitHub Copilot - completed the GitHub Skills exercise, added activities, participants, unregister and tests, merged PR #2.</li>
+        <li data-category="copilot">Copilot Simple Portfolio - this website, built with GitHub Copilot.</li>
+        <li data-category="python">Mergington High School activities app - FastAPI app for signing up for extracurricular activities.</li>
+      </ul>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Find me on GitHub: <a href="https://github.com/a878073501-stack">a878073501-stack</a></p>
+    </section>
+  </main>
+  <footer>
+    <p>Built with GitHub Copilot for MLH Global Hack Week: Open Source Week, December 2026.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
